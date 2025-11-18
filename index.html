@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Calculator</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.8.1/core.css" />
+        <script type="module" src="https://pyscript.net/releases/2025.8.1/core.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+ <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+    <style>
+    body {
+    background-color: #fff5ee;
+    font-family: 'Montserrat', Arial, sans-serif;
+    color: black;
+    }
+    h1{
+    background-color: #8a6851;
+    padding: 5px;
+    border-radius: 20px;
+    color: white;
+    font-weight: bolder
+    }
+    h3{
+    background-color: #8a6851;
+    padding: 10px;
+    border-radius: 20px;
+    color: white;
+    text-align: center;
+    font-weight: bolder;
+    }
+  </style>
+<body>
+<div class="container mx-auto d-block mt-5 p-4 border rounded" style="max-width: 750px; background-color: white; box-shadow: 0cap 0 4px 8px rgba(0, 0, 0, 0.1);">
+    <h1 style="text-align: center;">Grade Calculator</h1>
+    <label>First Name:</label>
+    <input type="text" class="form-control" id="fname" placeholder="Enter Student First Name" style="width: 350px;"><br>
+    <label>Last Name:</label>
+    <input type="text" class="form-control" id="lname" placeholder="Enter Student Last Name" style="width: 350px;"><br>
+    <label>Grade Level & Section</label>
+     <select class="form-select" id="gands" style="width: 400px;">
+                <option value="" selected disabled>Select Grade & Section</option>
+				<option value="7-Emerald">7-Emerald</option>	
+				<option value="7-Ruby">7-Ruby</option>
+				<option value="7-Sapphire">7-Sapphire</option>
+				<option value="7-Topaz">7-Topaz</option>
+                <option value="8-Emerald">8-Emerald</option>
+                <option value="8-Ruby">8-Ruby</option>
+                <option value="8-Sapphire">8-Sapphire</option>
+                <option value="8-Topaz">8-Topaz</option>
+                <option value="8-Jade">8-Jade</option>
+                <option value="9-Emerald">9-Emerald</option>
+                <option value="9-Ruby">9-Ruby</option>
+                <option value="9-Sapphire">9-Sapphire</option>
+                <option value="9-Topaz">9-Topaz</option>
+                <option value="9-Jade">9-Jade</option>
+                <option value="10-Emerald">10-Emerald</option>
+                <option value="10-Ruby">10-Ruby</option>
+                <option value="10-Sapphire">10-Sapphire</option>
+                <option value="10-Topaz">10-Topaz</option>
+
+			</select>
+    <br><br>
+    <h3>Enter Your Grades:</h3>
+    <label>Science</label>
+    <input type="number" class="form-control" id="sci" placeholder="Enter Science Grade" style=" width: 400px;"><br>
+    <label>English</label>
+    <input type="number" class="form-control" id="eng" placeholder="Enter English Grade" style=" width: 400px;"><br>
+    <label>Math</label>
+    <input type="number" class="form-control" id="math" placeholder="Enter Math Grade" style=" width: 400px;"><br>
+    <label>Filipino</label>
+    <input type="number" class="form-control" id="fil" placeholder="Enter Filipino Grade" style=" width: 400px;"><br>
+    <label>ICT</label>
+    <input type="number" class="form-control" id="ict" placeholder="Enter ICT Grade" style=" width: 400px;"><br>
+    <label>PE</label>
+    <input type="number" class="form-control" id="pe" placeholder="Enter PE Grade" style=" width: 400px;"><br><br>
+<div class="mx-auto d-block text-center">
+<button type="submit" py-click="calculate_gwa" style="width: 200px;" class="btn btn-primary">Calculate GWA</button>
+</div>
+<br><br>
+<div class="container2">
+    <h5 id="name"></h5><br>
+    <h6 id="secandgr"></h6><br>
+    <div id="grade_output"></div>
+</div>
+<br>
+    <div id="gwa_output"></div>
+
+</div>
+<br><Br>
+<div>
+    <footer style="text-align: center; color: #555; font-size: 14px;">
+        2025 Pastee. All rights reserved. @Lucas T. Reyes
+    </footer>
+</div>
+<br><br>
+<script type="py" src="main.py"></script>
+</body>
+</html>
